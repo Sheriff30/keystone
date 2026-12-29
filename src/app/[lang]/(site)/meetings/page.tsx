@@ -36,7 +36,7 @@ export default async function MeetingsPage({ params, searchParams }: Props) {
           const area = areas.find(({ slug }) => slug === meeting.area);
           return (
             <li key={meeting.id} className="flex flex-wrap items-center gap-x-8 gap-y-4 rounded-sm bg-surface p-6">
-              <p className="font-display text-4xl font-bold tabular-nums">{meeting.at}</p>
+              <p className="font-display text-4xl font-bold">{meeting.at}</p>
               <div className="min-w-0 grow">
                 <p className="text-xl font-semibold">{formats.date(meeting.day, 'weekday')}</p>
                 <p className="text-lg">
@@ -45,7 +45,7 @@ export default async function MeetingsPage({ params, searchParams }: Props) {
                 <p className="text-fg-muted">{t('meetings.where', { code: meeting.code })}</p>
                 {area && (
                   <p className="mt-2 text-lg text-pretty">
-                    {t('meetings.bring', { what: area.bring.join(lang === 'ar' ? '، ' : ', ') })}
+                    {t('meetings.bring', { what: area.bring.join(lang === 'ar' ? '؛ ' : '; ') })}
                   </p>
                 )}
               </div>

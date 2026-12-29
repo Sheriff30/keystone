@@ -2,7 +2,7 @@
 
 A small law firm: set prices, plain answers, a diary to book, and the desk that writes back.
 
-**Live:** https://keystone-three-tau.vercel.app
+**Live:** https://LIVE
 
 ## What it does
 

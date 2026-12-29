@@ -24,7 +24,7 @@ export default async function HomePage({ params }: Props) {
     <>
       <section className="mx-auto grid max-w-6xl items-center gap-x-12 gap-y-14 px-4 pt-10 pb-20 sm:px-6 lg:grid-cols-[5fr_7fr] lg:pt-14">
         <div>
-          <h1 className="font-display text-5xl leading-[1.08] font-extrabold sm:text-[3.6rem]">
+          <h1 className="font-display text-5xl leading-[1.08] font-extrabold sm:text-[3.2rem]">
             {t('home.title')
               .split(/(?<=\.) /)
               .map((line) => (
