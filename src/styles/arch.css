@@ -1,0 +1,67 @@
+.stone {
+  fill: #7a1626;
+  stroke: var(--canvas, #dde2e3);
+  stroke-width: 5;
+  transition: transform 0.35s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.stone-1 {
+  fill: #8d2435;
+}
+
+.stone-2 {
+  fill: #6a1120;
+}
+
+.stone-key {
+  fill: #f3b3b6;
+}
+
+.arch-stone {
+  transition: transform 0.35s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+/* Reach for a stone and it comes a little out of the arch. */
+a:hover > .arch-stone,
+a:focus-visible > .arch-stone {
+  transform: translate(var(--out-x), var(--out-y));
+}
+
+.arch a:focus-visible {
+  outline: none;
+}
+
+.arch a:focus-visible .stone {
+  stroke: var(--color-fg);
+}
+
+[dir='rtl'] .font-display {
+  font-weight: 700;
+  line-height: 1.45;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  /* Built from both sides, and held by the last one. */
+  .arch-stone-in {
+    animation: lay 0.55s cubic-bezier(0.3, 1.3, 0.6, 1) backwards;
+    animation-delay: calc(var(--n) * 130ms);
+  }
+
+  .arch-key-in {
+    animation: drop 0.6s 0.62s cubic-bezier(0.5, 0, 0.8, 1.35) backwards;
+  }
+}
+
+@keyframes lay {
+  from {
+    transform: translate(calc(var(--out-x) * 7), calc(var(--out-y) * 7));
+    opacity: 0;
+  }
+}
+
+@keyframes drop {
+  from {
+    transform: translateY(-9rem);
+    opacity: 0;
+  }
+}

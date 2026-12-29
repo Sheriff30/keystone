@@ -1,0 +1,187 @@
+{
+  "site": {
+    "name": "Keystone",
+    "description": "A small law firm with set prices and plain answers. Ask first, decide later.",
+    "skip": "Skip to content",
+    "toLight": "Use the light theme",
+    "toDark": "Use the dark theme",
+    "menu": "Menu",
+    "main": "Main menu"
+  },
+  "common": {
+    "close": "Close",
+    "cancel": "Cancel",
+    "retry": "Try again",
+    "save": "Save"
+  },
+  "account": {
+    "open": "{name}’s account",
+    "guest": "Guest",
+    "signOut": "Sign out",
+    "matters": "My questions",
+    "meetings": "My meetings",
+    "desk": "The desk"
+  },
+  "auth": {
+    "name": "Your name",
+    "email": "Email",
+    "password": "Password",
+    "login": {
+      "title": "Sign in",
+      "text": "Welcome back.",
+      "forgot": "Forgot your password?",
+      "new": "New here?"
+    },
+    "signUp": {
+      "title": "Create an account",
+      "text": "It takes a minute.",
+      "hint": "At least 8 characters.",
+      "submit": "Create the account",
+      "have": "Already have an account?",
+      "confirm": "Check your email for a link to confirm your account."
+    },
+    "forgot": {
+      "title": "Reset your password",
+      "text": "Enter your email and we’ll send you a link to choose a new one.",
+      "submit": "Send the link",
+      "sent": "If there is an account with that address, a link is on its way.",
+      "back": "Back to signing in"
+    },
+    "reset": {
+      "title": "Choose a new password",
+      "password": "New password",
+      "submit": "Save the password"
+    }
+  },
+  "errors": {
+    "required": "This can’t be empty.",
+    "email": "Enter a valid email address.",
+    "long": "That’s too long.",
+    "shortPassword": "Use at least 8 characters.",
+    "longPassword": "Use 72 characters at most.",
+    "weakPassword": "That password is too easy to guess. Try a longer one.",
+    "credentials": "The email or password is incorrect.",
+    "takenEmail": "There is already an account with this address.",
+    "expiredLink": "That link has expired or was already used. Ask for a new one.",
+    "connection": "That didn’t go through. Try again in a moment.",
+    "page": "Something went wrong",
+    "pageText": "It’s on our side. Try again in a moment.",
+    "area": "Choose the nearest one.",
+    "slot": "Choose a time.",
+    "taken": "Somebody was quicker. That time has just gone; pick another.",
+    "tooMany": "That’s the most we can keep open for one person."
+  },
+  "notFound": {
+    "title": "Page not found",
+    "text": "It may have moved, or the address has a typo.",
+    "home": "Go home"
+  },
+  "nav": {
+    "prices": "Prices",
+    "people": "People",
+    "matters": "My questions",
+    "meetings": "My meetings",
+    "desk": "The desk"
+  },
+  "home": {
+    "title": "Ask a lawyer. Get an answer.",
+    "text": "Not a brochure, not a call centre. Write what happened, and one of four lawyers writes back.",
+    "how": "The first answer is free. If you need more, the price is on the wall before you say yes.",
+    "key": "You",
+    "areas": "What people bring us",
+    "from": "from {price}",
+    "people": "Who writes back"
+  },
+  "ask": {
+    "question": "What happened?",
+    "area": "It’s about",
+    "choose": "Choose one",
+    "name": "Your name",
+    "send": "Send it"
+  },
+  "area": {
+    "asked": "What people ask first",
+    "prices": "What it costs",
+    "bring": "Bring these if you have them",
+    "ask": "Yours is different? Ask.",
+    "people": "Who does this"
+  },
+  "prices": {
+    "title": "The price is the price",
+    "text": "A lawyer who charges by the hour is paid for being slow. We’d rather not be.",
+    "set": "Each price covers the whole job, calls and letters included. If it turns into something else, we stop and tell you first."
+  },
+  "people": {
+    "title": "Four people, and a kettle",
+    "text": "You’ll always talk to the one who does the work. Half an hour, across a table, costs nothing.",
+    "next": "Free on {day} at {at}"
+  },
+  "book": {
+    "title": "Half an hour, free",
+    "text": "At the office. Come early; there’s tea.",
+    "when": "When?",
+    "about": "What about?",
+    "note": "Anything to read first?",
+    "noteHint": "A line or two saves you ten minutes on the day.",
+    "go": "Book it"
+  },
+  "meetings": {
+    "empty": "No meetings yet",
+    "emptyText": "The first half hour with any of us is free.",
+    "find": "See who’s free",
+    "booked": "Booked. See you then.",
+    "where": "4 Mason Street, second floor. Say {code} at the door.",
+    "bring": "If you have them, bring: {what}.",
+    "callOff": "Call it off",
+    "offTitle": "Call this meeting off?",
+    "offText": "The half hour goes back in the diary for someone else.",
+    "offYes": "Call it off",
+    "off": "Called off."
+  },
+  "matters": {
+    "empty": "You haven’t asked anything",
+    "emptyText": "Questions and their answers are kept here, and only you can read them.",
+    "ask": "Ask something"
+  },
+  "status": {
+    "new": "Waiting",
+    "answered": "Answered",
+    "closed": "Closed"
+  },
+  "thread": {
+    "title": "About {area}",
+    "new": "It’s on somebody’s desk.",
+    "answered": "Answered.",
+    "closed": "Closed, but you can always write again.",
+    "code": "Reference {code}.",
+    "more": "Add something",
+    "answer": "Your answer",
+    "signed": "Signed by",
+    "send": "Send",
+    "sent": "Sent.",
+    "sample": "This is a sample firm, so nobody is reading. But you can sit on the other side and answer it yourself:",
+    "toDesk": "go to the desk"
+  },
+  "desk": {
+    "empty": "The other side of the arch",
+    "emptyText": "This is where the firm answers. Sit down, and there’ll be a morning’s post, with anything you asked yourself.",
+    "sit": "Sit at the desk",
+    "text": "A sample desk. What you write here is seen by you only.",
+    "show": "Show",
+    "none": {
+      "new": "Nobody is waiting. Put the kettle on.",
+      "answered": "Nothing answered yet.",
+      "closed": "Nothing closed yet."
+    },
+    "close": "Close it",
+    "reopen": "Open it again",
+    "said": "What we usually say",
+    "start1": "Don’t sign anything until we’ve spoken.",
+    "start2": "Could you send me a photo of every page?",
+    "start3": "The first half hour is free. Shall we sit down this week?"
+  },
+  "footer": {
+    "last": "If the letter says you have until Friday, don’t wait until Friday.",
+    "sample": "A sample firm. Nothing here is legal advice, and the lawyers are invented."
+  }
+}
